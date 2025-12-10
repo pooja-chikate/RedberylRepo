@@ -32,9 +32,9 @@ public class Flib {
 		
 		
 	}
-	public static String readDataFromExcel(String sheetName,int rowIndex,int cellIndex)
+	public static String readDataFromExcel(String excelPath,String sheetName,int rowIndex,int cellIndex)
 	{
-		File f=new File("EXCEL_PATH");
+		File f=new File(excelPath);
 		FileInputStream fis = null;
 		try {
 			fis = new FileInputStream(f);
